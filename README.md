@@ -1,21 +1,34 @@
-![Bilal Jarifa, full-stack developer](assets/profile-banner.png)
+![Bilal Jarifa, full-stack developer](assets/profile-banner.jpg)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Projects-C54D2E?style=for-the-badge)](https://github.com/bilaljarifa/bilal.portfolio)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/bilal-jarifa-dev)
-[![Email](https://img.shields.io/badge/Email-Get_in_touch-414141?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bilaljarifa01@gmail.com)
+<p align="center">
+  <a href="https://github.com/bilaljarifa/bilal.portfolio"><img src="https://img.shields.io/badge/Portfolio-C65532?style=for-the-badge" alt="Portfolio repository"></a>
+  <a href="https://github.com/bilaljarifa/bilal.portfolio/blob/main/public/Bilal_Jarifa.pdf"><img src="https://img.shields.io/badge/Resume-PDF-292524?style=for-the-badge" alt="Résumé PDF"></a>
+  <a href="https://www.linkedin.com/in/bilal-jarifa-dev"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:bilaljarifa01@gmail.com"><img src="https://img.shields.io/badge/Email-292524?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email Bilal"></a>
+</p>
 
 ## About me
 
-I’m a full-stack developer based in Morocco. I studied computer engineering at Université Internationale de Rabat (UIR) and have built web applications for education and business through internships and freelance work.
+I’m a full-stack developer based in Morocco. I studied computer engineering at Université Internationale de Rabat (UIR) and have worked on bilingual academic and business applications through internships and freelance projects.
 
-## Selected projects
+## Featured projects
 
-| Project | What I built |
-| --- | --- |
-| [Optiport](https://github.com/bilaljarifa/otiport) | An ETF portfolio analysis platform with forecasting, risk analysis, backtesting, and simulated trading. |
-| [ChatWithMe](https://github.com/bilaljarifa/Chat-app-Websites) | A real-time messaging app with direct and group conversations, friend requests, and presence indicators. |
-| [Librairie Novelty](https://github.com/bilaljarifa/Librairie-Novelty) | My adaptation of a PHP bookstore, with catalog filtering, a mobile layout, and a sample checkout. |
-| [Doctoral Portal](https://github.com/bilaljarifa/plateforme_doctorale) | A bilingual academic portal with doctoral profiles, research records, and annual re-enrollment workflows. |
+### Optiport
+
+My final-year project at UIR. It brings ETF research, portfolio risk analysis, and simulated trading into a React interface backed by FastAPI. I implemented LSTM return forecasts and walk-forward backtests on historical data. [Source code](https://github.com/bilaljarifa/otiport)
+
+<img src="assets/optiport-comparison.jpg" alt="Optiport compares forecast models on archived ETF prices, with error metrics and directional accuracy" width="670">
+
+### ChatWithMe
+
+A React messaging app with direct and group chats, friend discovery, and online status. Socket.IO handles live updates, and an Express API stores conversations and friend lists in MongoDB. [Interactive demo](https://chatwithme-demo.bushyolive128.chatgpt.site/) · [Source code](https://github.com/bilaljarifa/Chat-app-Websites)
+
+<img src="assets/chatwithme-messages.webp" alt="ChatWithMe demo showing a sample direct conversation and the online contacts list" width="670">
+
+### More projects
+
+- **Librairie Novelty** adds searchable categories, a mobile catalog, and sample checkout to a PHP and MySQL bookstore. [Source code](https://github.com/bilaljarifa/Librairie-Novelty)
+- **Doctoral Portal** organizes doctoral profiles, research records, and annual re-enrollment in a bilingual Laravel and Livewire application. [Source code](https://github.com/bilaljarifa/plateforme_doctorale)
 
 ## Tools I work with
 
