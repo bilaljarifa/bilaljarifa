@@ -11,25 +11,6 @@
 
 I’m a full-stack developer based in Morocco. I studied computer engineering at Université Internationale de Rabat (UIR) and have worked on bilingual academic and business applications through internships and freelance projects.
 
-## Featured projects
-
-### Optiport
-
-My final-year project at UIR. It brings ETF research, portfolio risk analysis, and simulated trading into a React interface backed by FastAPI. I implemented LSTM return forecasts and walk-forward backtests on historical data. [Source code](https://github.com/bilaljarifa/otiport)
-
-<img src="assets/optiport-comparison.jpg" alt="Optiport compares forecast models on archived ETF prices, with error metrics and directional accuracy" width="670">
-
-### ChatWithMe
-
-A React messaging app with direct and group chats, friend discovery, and online status. Socket.IO handles live updates, and an Express API stores conversations and friend lists in MongoDB. [Interactive demo](https://chatwithme-demo.bushyolive128.chatgpt.site/) · [Source code](https://github.com/bilaljarifa/Chat-app-Websites)
-
-<img src="assets/chatwithme-messages.webp" alt="ChatWithMe demo showing a sample direct conversation and the online contacts list" width="670">
-
-### More projects
-
-- **Librairie Novelty** adds searchable categories, a mobile catalog, and sample checkout to a PHP and MySQL bookstore. [Source code](https://github.com/bilaljarifa/Librairie-Novelty)
-- **Doctoral Portal** organizes doctoral profiles, research records, and annual re-enrollment in a bilingual Laravel and Livewire application. [Source code](https://github.com/bilaljarifa/plateforme_doctorale)
-
 ## Tools I work with
 
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
@@ -41,3 +22,66 @@ A React messaging app with direct and group chats, friend discovery, and online 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-00684A?style=flat-square&logo=mongodb&logoColor=white)
+
+## Featured projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <h3>Optiport</h3>
+      <p><em>ETF analytics and simulated trading</em></p>
+      <p>
+        <a href="https://github.com/bilaljarifa/otiport"><img src="https://img.shields.io/badge/Source_Code-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Optiport source code"></a>
+      </p>
+      <p>My final-year project at UIR combines LSTM forecasts, portfolio risk analysis, and walk-forward backtesting on historical ETF prices.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&amp;logo=react&amp;logoColor=black" alt="React">
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript">
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI">
+      </p>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <h3>ChatWithMe</h3>
+      <p><em>Real-time messaging</em></p>
+      <p>
+        <a href="https://chatwithme-demo.bushyolive128.chatgpt.site/"><img src="https://img.shields.io/badge/Try_Demo-C65532?style=for-the-badge" alt="Try the ChatWithMe interactive demo"></a>
+        <a href="https://github.com/bilaljarifa/Chat-app-Websites"><img src="https://img.shields.io/badge/Source_Code-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="ChatWithMe source code"></a>
+      </p>
+      <p>Direct and group conversations with friend discovery, typing indicators, and online status.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&amp;logo=react&amp;logoColor=black" alt="React">
+        <img src="https://img.shields.io/badge/Socket.IO-24292F?style=flat-square&amp;logo=socketdotio&amp;logoColor=white" alt="Socket.IO">
+        <img src="https://img.shields.io/badge/Express-444444?style=flat-square&amp;logo=express&amp;logoColor=white" alt="Express">
+        <img src="https://img.shields.io/badge/MongoDB-00684A?style=flat-square&amp;logo=mongodb&amp;logoColor=white" alt="MongoDB">
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <h3>Librairie Novelty</h3>
+      <p><em>Responsive bookstore demo</em></p>
+      <p>
+        <a href="https://github.com/bilaljarifa/Librairie-Novelty"><img src="https://img.shields.io/badge/Source_Code-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Librairie Novelty source code"></a>
+      </p>
+      <p>My adaptation of Novelty adds a mobile catalog, search and category filters, and a sample checkout with order tracking.</p>
+      <p>
+        <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&amp;logo=php&amp;logoColor=white" alt="PHP">
+        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&amp;logo=mysql&amp;logoColor=white" alt="MySQL">
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=black" alt="JavaScript">
+      </p>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <h3>Doctoral Portal</h3>
+      <p><em>Bilingual academic administration</em></p>
+      <p>
+        <a href="https://github.com/bilaljarifa/plateforme_doctorale"><img src="https://img.shields.io/badge/Source_Code-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Doctoral Portal source code"></a>
+      </p>
+      <p>A portal for doctoral profiles, research publications, and annual re-enrollment, built with Laravel and Livewire.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&amp;logo=laravel&amp;logoColor=white" alt="Laravel">
+        <img src="https://img.shields.io/badge/Livewire-4E56A6?style=flat-square&amp;logo=livewire&amp;logoColor=white" alt="Livewire">
+        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&amp;logo=mysql&amp;logoColor=white" alt="MySQL">
+      </p>
+    </td>
+  </tr>
+</table>
